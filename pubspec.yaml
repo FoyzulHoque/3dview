@@ -1,0 +1,19 @@
+name: model_viewer_app
+description: 3D Object Viewer with asset loading
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  model_viewer_plus: ^1.9.0   # stable GLB / GLTF / OBJ viewer
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/models/     # drop your .glb / .gltf / .obj files here
